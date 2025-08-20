@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/drink.css">
+    <title>Document</title>
+</head>
+<body>
+    <h2>سفارش ساز نوشیدنی</h2>
+<div id="card">
+    <div id="title" class="cardtitle">نوع نوشیدنی را انتخاب کن</div>
+    <input type="text" id="entname" placeholder="نام :">
+    <select  id="items">
+        <option value="" disabled selected>نوع نوشیدنی</option>
+        <option value="قهوه">قهوه</option>
+        <option value="چای">چای</option>
+        <option value="آب پرتقال">آب پرتقال</option>
+        <option value="شیر موز">شیر موز</option>
+    </select>
+    <button onclick="submitorder()">ثبت سفارش</button>
+    <button onclick="changetheme()">تغیر تم</button>
+    <button onclick="resetlist()">خالی کردن لیست</button>
+    <div id="errmsg" class="error"></div>
+</div>
+<div class="orderbox" id="orderlist">
+    <strong>سفارش های ثبت شده :</strong>
+    <ul id="orders"></ul>
+</div>
+
+    <script src="/js/drink.js"></script>
+</body>
+</html>

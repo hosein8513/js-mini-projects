@@ -1,0 +1,33 @@
+.textbox{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#text{
+    width: 50%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: antiquewhite;
+    border-radius: 20px;
+    box-shadow: 0 0 20px black;
+    font-size: 20px;
+}
+#changetext{
+    width: 60px;
+    height: 40px;
+    background-color: green;
+}
+#chsngesize{
+    width: 60px;
+    height: 40px;
+    background-color: aquamarine;
+}
+#changebgc{
+    width: 60px;
+    height: 40px;
+    background-color: chocolate;
+}

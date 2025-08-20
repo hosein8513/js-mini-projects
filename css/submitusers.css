@@ -1,0 +1,101 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    direction: rtl;
+    width: 50%;
+    height: 900px;
+    padding: 10px;
+    border: 1px solid black;
+    box-shadow: 0 0 10px gray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    gap: 2rem;
+}
+
+input {
+    width: 90%;
+    height: 40px;
+    border: 1px solid gray;
+    margin: 1rem;
+    border-radius: 7px;
+}
+
+select {
+    width: 90%;
+    height: 40px;
+    border: 1px solid gray;
+    border-radius: 7px;
+    margin-right: 1.3rem;
+}
+
+button {
+    width: 85%;
+    height: 45px;
+    border: none;
+    background-color: aquamarine;
+    border-radius: 8px;
+}
+
+#submit {
+    margin-top: 1rem;
+    margin-right: 3.5rem;
+}
+
+#modal {
+    opacity: 0;
+    visibility: hidden;
+    position: fixed;
+    direction: rtl;
+    display: flex;
+    flex-direction: column;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    box-shadow: 0 0 5px gray;
+    z-index: 1000;
+    transition: all .5s;
+    padding: 2rem;
+}
+
+#modal h3 {
+    padding: 10px;
+}
+
+ul {
+    border: 1px solid blue;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+li {
+    border-radius: 10px;
+    border: 1px solid red;
+    padding: 10px;
+    width: 90%;
+}
+
+#overlay {
+    opacity: 0;
+    visibility: hidden;
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, .5);
+    z-index: 999;
+    transition: all .5s;
+}

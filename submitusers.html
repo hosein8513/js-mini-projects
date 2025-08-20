@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/submitusers.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container">
+        <h2>فرم ثبت کاربران</h2>
+        <form id="form">
+            <input type="text" id="name" placeholder="نام">
+            <input type="text" id="family" placeholder="نام خانوادگی">
+            <input type="email" id="email" placeholder="ایمیل">
+            <input type="text" id="job" placeholder="شغل">
+            <input type="number" id="phone" placeholder="شماره تلفن">
+            <select id="gender">
+                <option value="">لطفا جنسیت خود را انتخاب کنید</option>
+                <option value="مرد">مرد</option>
+                <option value="زن">زن</option>
+            </select>
+            <button type="submit" id="submit">ثبت کاربر</button>
+        </form>
+
+        <button id="showall">نمایش همه کاربران</button>
+        <button id="search">جسنجو با ایمیل</button>
+        <button id="isjob">آیا همه شغل دارند؟</button>
+        <button id="man">آیا حداقل یک مرد وجود دارد؟</button>
+
+
+
+
+    </div>
+    <div id="overlay"></div>
+    <div id="modal"></div>
+
+
+
+
+
+    <script src="/js/submitusers.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/events.css">
+    <title>Document</title>
+</head>
+<body>
+    <!-- mouse events -->
+<button onclick="changecolor(this)">click to change color(at)</button>
+<button id="btn">click to change color(js)</button>
+
+<!-- keyboard events -->
+<input onkeydown="console.log('کلیدی فشرده شد');
+" placeholder="type(at)">
+<input id="key" placeholder="type(js)">
+
+<!-- form events -->
+<input type="checkbox" onchange="console.log(this.checked);
+" >checkbox(at)
+<input type="checkbox" id="check" >checkbox(js)
+<!-- clipboard events -->
+<div class="copy" oncopy ="alert('کپی شد')">copy (at)</div>
+<div class="copy" id="copyjs">copy (js)</div>
+<!-- drag & drop events -->
+<div class="box" draggable="true" ondragstart="console.log('درگ شد');
+">at</div>
+<div class="box" id="jsbox" draggable="true">js</div>
+
+
+    <script src="/js/events.js"></script>
+</body>
+</html>

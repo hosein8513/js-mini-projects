@@ -1,0 +1,62 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    direction: rtl;
+}
+
+#showinfoemation {
+    width: 150px;
+    height: 40px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+table {
+    width: 90%;
+    height: 800px;
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+    opacity: 0;
+    transition: all 1s;
+}
+thead{
+    width: 100%;
+    height: 10%;
+    background-color: chartreuse;
+}
+td,th{
+    border: 1px solid black;
+    border-radius: 10px;
+}
+input{
+    width: 170px;
+    height: 30px;
+    border-radius: 10px;
+    background-color: bisque;
+}
+#submit{
+    width: 110px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    background-color: chartreuse;
+}
+#delete{
+    width: 80px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    background-color: red;
+}
+#edit{
+    width: 60px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    background-color: darkorange;
+}

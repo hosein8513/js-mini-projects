@@ -1,0 +1,66 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+    direction: rtl;
+}
+#card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 500px;
+    flex-wrap: wrap;
+    gap: 1rem;
+    background-color: antiquewhite;
+    box-shadow: 0 0 10px gray;
+    border-radius: 10px;
+    border: none;
+}
+h2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#entname{
+    width: 100%;
+    height: 10%;
+    border-radius: 10px;
+    border: none;
+}
+#items{
+    width: 95%;
+    height: 10%;
+    border-radius: 5px;
+    border: none;
+}
+.cardtitle{
+    width: 100%;
+    height: 10%;
+    font-size: 35px;
+}
+button{
+    width: 25%;
+    height: 40px;
+    font-size: 15px;
+    background-color: mediumblue;
+    color: white;
+    font-weight: 900;
+}
+.orderbox{
+    width: 50%;
+    height: 300px;
+    border-radius: 10px;
+    border: none;
+    background-color: cadetblue;
+    padding: 20px;
+}
+.blueblack{
+    background: linear-gradient(blue , black);
+}
+.error{
+    color: red;
+    width: 100%;
+    height: 5%;
+}

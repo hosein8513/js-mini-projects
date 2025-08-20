@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/coffeorder.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="form">
+<h1>فرم سفارش قهوه</h1>
+<input type="text" id="name" placeholder="لطفا نام خود را وارد کنید :">
+<input type="text" id="drinktype" placeholder="(قهوه ، چای) لطفا نوع نوشیدنی خود را وارد کنید ">
+<input type="text" id="extras" placeholder=" (میتوانید خالی بگذارید)لطفا افزودنی های خود را وارد کنید (شیر ، شکر )">
+<button onclick="submitorder()">ثبت سفارش</button>
+<div id="error"></div>
+    </div>
+    <div id="orderslist">
+<ul id="orders"></ul>
+
+    </div>
+
+
+
+
+    <script src="/js/coffeeorder.js"></script>
+</body>
+
+</html>
